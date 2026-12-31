@@ -6,13 +6,13 @@ Mod de Fabric para PvP: teclas na tela, armadura, alertas, cores e um menu próp
 
 ## Baixar
 
-**[⬇ Baixar a versão mais recente](https://github.com/MrRafaPT/Shadow-Menu/releases/latest)**
+Clique na sua versão do Minecraft:
 
-| Seu Minecraft | Arquivo |
+| Seu Minecraft | Download (2.7.0) |
 | --- | --- |
-| 26.1 | `shadow-menu-26.1.jar` |
-| 1.21.11 | `shadow-menu-1.21.11.jar` |
-| 1.21.4 | `shadow-menu-1.21.4.jar` |
+| 26.1 | [⬇ shadow-menu-26.1.jar](https://github.com/MrRafaPT/Shadow-Menu/raw/main/baixar/shadow-menu-26.1.jar) |
+| 1.21.11 | [⬇ shadow-menu-1.21.11.jar](https://github.com/MrRafaPT/Shadow-Menu/raw/main/baixar/shadow-menu-1.21.11.jar) |
+| 1.21.4 | [⬇ shadow-menu-1.21.4.jar](https://github.com/MrRafaPT/Shadow-Menu/raw/main/baixar/shadow-menu-1.21.4.jar) |
 
 1. Instale o [Fabric Loader](https://fabricmc.net/use/) e o Fabric API da sua versão.
 2. Coloque o `.jar` certo na pasta `mods`.

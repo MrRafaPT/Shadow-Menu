@@ -33,7 +33,7 @@ import shadowmenu.base.Live;
 final class Discord {
 	/** Aplicação criada em discord.com/developers; o nome dela é o que aparece no perfil. */
 	private static final String APPLICATION = "1588210705029406720";
-	private static final String DOWNLOAD = "https://github.com/MrRafaPT/Shadow-Menu/releases/latest";
+	private static final String DOWNLOAD = "https://github.com/MrRafaPT/Shadow-Menu#baixar";
 	private static final int HANDSHAKE = 0;
 	private static final int FRAME = 1;
 	private static final int CLOSE = 2;
