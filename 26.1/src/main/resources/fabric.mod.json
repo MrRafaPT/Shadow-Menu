@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "shadowmenu",
+	"version": "${version}",
+	"name": "Shadow Menu",
+	"description": "Teclas na tela, FPS, ping, TPS, alertas de PvP e cores personalizadas.",
+	"authors": ["Shadow Menu"],
+	"license": "All-Rights-Reserved",
+	"contact": { "homepage": "https://github.com/MrRafaPT/Shadow-Menu", "sources": "https://github.com/MrRafaPT/Shadow-Menu", "issues": "https://github.com/MrRafaPT/Shadow-Menu/issues" },
+	"icon": "assets/shadowmenu/icon.png",
+	"environment": "client",
+	"entrypoints": { "client": ["shadowmenu.base.BaseMod"] },
+	"mixins": [{ "config": "shadowmenu.client.mixins.json", "environment": "client" }],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"breaks": { "voidkeys": "*" }
+}

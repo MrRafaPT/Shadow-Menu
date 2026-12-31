@@ -1,0 +1,28 @@
+{
+	"required": true,
+	"package": "shadowmenu.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientPacketListenerMixin",
+		"ContextualBarRendererMixin",
+		"EntityRendererMixin",
+		"EquipmentLayerRendererMixin",
+		"ExperienceBarRendererMixin",
+		"GuiGraphicsExtractorMixin",
+		"GuiMixin",
+		"ItemInHandRendererMixin",
+		"ItemModelResolverMixin",
+		"KeyMappingMixin",
+		"LightmapRenderStateExtractorMixin",
+		"LivingEntityRendererMixin",
+		"MinecraftAccessor",
+		"MinecraftMixin",
+		"MobEffectProviderMixin",
+		"PackRepositoryMixin",
+		"ScreenEffectRendererMixin",
+		"SpellParticleMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
