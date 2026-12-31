@@ -51,9 +51,4 @@ Com o Discord aberto no computador, seu perfil mostra o Shadow Menu, a versão d
 
 Os scripts `compilar.sh` mostram os passos usados; os caminhos das bibliotecas precisam ser ajustados.
 
-## Créditos
-
-- Texturas da cor da durabilidade: [PvP Dynamic Armor Durability](https://www.curseforge.com/minecraft/texture-packs/pvp-dynamic-armor-durability), de _FiddleAFox_ (WTFPL).
-- Fonte: Poppins (SIL Open Font License).
-
 Não é um produto oficial do Minecraft e não tem ligação com a Mojang nem com a Microsoft.
